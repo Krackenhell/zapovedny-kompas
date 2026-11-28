@@ -1,26 +1,26 @@
 {
  "source": "NASA FIRMS: NOAA-20 и NOAA-21, последние 48 часов",
  "radius_m": 5000,
- "updated": "2026-11-28T07:42:43Z",
+ "updated": "2026-11-28T16:51:08Z",
  "regions": {
   "tyumen": {
    "status": "ok",
-   "updated": "2026-11-28T07:42:43Z",
-   "attempted": "2026-11-28T07:42:43Z",
+   "updated": "2026-11-28T16:51:08Z",
+   "attempted": "2026-11-28T16:51:08Z",
    "checked_points": 0,
    "fires": []
   },
   "moscow": {
    "status": "ok",
-   "updated": "2026-11-28T07:42:43Z",
-   "attempted": "2026-11-28T07:42:43Z",
+   "updated": "2026-11-28T16:51:08Z",
+   "attempted": "2026-11-28T16:51:08Z",
    "checked_points": 0,
    "fires": []
   },
   "moscow-oblast": {
    "status": "ok",
-   "updated": "2026-11-28T07:42:43Z",
-   "attempted": "2026-11-28T07:42:43Z",
+   "updated": "2026-11-28T16:51:08Z",
+   "attempted": "2026-11-28T16:51:08Z",
    "checked_points": 2,
    "fires": [
     {
