@@ -1,14 +1,66 @@
 {
  "source": "NASA FIRMS: NOAA-20 и NOAA-21, последние 48 часов",
  "radius_m": 5000,
- "updated": "2026-12-13T00:02:07Z",
+ "updated": "2026-12-13T13:21:51Z",
  "regions": {
   "tyumen": {
    "status": "ok",
-   "updated": "2026-12-13T00:02:07Z",
-   "attempted": "2026-12-13T00:02:07Z",
-   "checked_points": 2,
+   "updated": "2026-12-13T13:21:51Z",
+   "attempted": "2026-12-13T13:21:51Z",
+   "checked_points": 6,
    "fires": [
+    {
+     "lat": 59.41334,
+     "lon": 71.62614,
+     "acquired": "2026-12-12T23:39:00Z",
+     "satellite": "NOAA-20",
+     "confidence": "средняя",
+     "frp": 3.0,
+     "daynight": "N",
+     "source": "VIIRS_NOAA20_NRT",
+     "region_id": "tyumen",
+     "near_oopt": false,
+     "first_seen": "2026-12-13T13:21:51Z"
+    },
+    {
+     "lat": 59.41063,
+     "lon": 71.62822,
+     "acquired": "2026-12-12T22:44:00Z",
+     "satellite": "NOAA-21",
+     "confidence": "средняя",
+     "frp": 5.63,
+     "daynight": "N",
+     "source": "VIIRS_NOAA21_NRT",
+     "region_id": "tyumen",
+     "near_oopt": false,
+     "first_seen": "2026-12-13T13:21:51Z"
+    },
+    {
+     "lat": 59.19916,
+     "lon": 71.366,
+     "acquired": "2026-12-12T21:59:00Z",
+     "satellite": "NOAA-20",
+     "confidence": "средняя",
+     "frp": 2.07,
+     "daynight": "N",
+     "source": "VIIRS_NOAA20_NRT",
+     "region_id": "tyumen",
+     "near_oopt": false,
+     "first_seen": "2026-12-13T13:21:51Z"
+    },
+    {
+     "lat": 59.41359,
+     "lon": 71.62941,
+     "acquired": "2026-12-12T21:59:00Z",
+     "satellite": "NOAA-20",
+     "confidence": "средняя",
+     "frp": 5.31,
+     "daynight": "N",
+     "source": "VIIRS_NOAA20_NRT",
+     "region_id": "tyumen",
+     "near_oopt": false,
+     "first_seen": "2026-12-13T13:21:51Z"
+    },
     {
      "lat": 59.41097,
      "lon": 71.6346,
@@ -39,21 +91,73 @@
   },
   "moscow": {
    "status": "ok",
-   "updated": "2026-12-13T00:02:07Z",
-   "attempted": "2026-12-13T00:02:07Z",
+   "updated": "2026-12-13T13:21:51Z",
+   "attempted": "2026-12-13T13:21:51Z",
    "checked_points": 0,
    "fires": []
   },
   "moscow-oblast": {
    "status": "ok",
-   "updated": "2026-12-13T00:02:07Z",
-   "attempted": "2026-12-13T00:02:07Z",
+   "updated": "2026-12-13T13:21:51Z",
+   "attempted": "2026-12-13T13:21:51Z",
    "checked_points": 0,
    "fires": []
   }
  },
- "checked_points": 2,
+ "checked_points": 6,
  "fires": [
+  {
+   "lat": 59.41334,
+   "lon": 71.62614,
+   "acquired": "2026-12-12T23:39:00Z",
+   "satellite": "NOAA-20",
+   "confidence": "средняя",
+   "frp": 3.0,
+   "daynight": "N",
+   "source": "VIIRS_NOAA20_NRT",
+   "region_id": "tyumen",
+   "near_oopt": false,
+   "first_seen": "2026-12-13T13:21:51Z"
+  },
+  {
+   "lat": 59.41063,
+   "lon": 71.62822,
+   "acquired": "2026-12-12T22:44:00Z",
+   "satellite": "NOAA-21",
+   "confidence": "средняя",
+   "frp": 5.63,
+   "daynight": "N",
+   "source": "VIIRS_NOAA21_NRT",
+   "region_id": "tyumen",
+   "near_oopt": false,
+   "first_seen": "2026-12-13T13:21:51Z"
+  },
+  {
+   "lat": 59.19916,
+   "lon": 71.366,
+   "acquired": "2026-12-12T21:59:00Z",
+   "satellite": "NOAA-20",
+   "confidence": "средняя",
+   "frp": 2.07,
+   "daynight": "N",
+   "source": "VIIRS_NOAA20_NRT",
+   "region_id": "tyumen",
+   "near_oopt": false,
+   "first_seen": "2026-12-13T13:21:51Z"
+  },
+  {
+   "lat": 59.41359,
+   "lon": 71.62941,
+   "acquired": "2026-12-12T21:59:00Z",
+   "satellite": "NOAA-20",
+   "confidence": "средняя",
+   "frp": 5.31,
+   "daynight": "N",
+   "source": "VIIRS_NOAA20_NRT",
+   "region_id": "tyumen",
+   "near_oopt": false,
+   "first_seen": "2026-12-13T13:21:51Z"
+  },
   {
    "lat": 59.41097,
    "lon": 71.6346,
